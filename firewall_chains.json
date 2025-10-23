@@ -1,0 +1,18 @@
+{
+  "chains": {
+    "25ee1fe4-937c-4756-be36-8351e1e22579": {
+      "id": "25ee1fe4-937c-4756-be36-8351e1e22579",
+      "name": "网信",
+      "description": "网信防火墙",
+      "purpose": "测试",
+      "components": [
+        {
+          "id": "6d5a6880-9392-40f6-a836-7f00f448762f",
+          "name": "网信",
+          "component_type": "f5_load_balancer",
+          "description": "网信互联网端口",
+          "inbound_ip": "180.76.205.189",
+          "inbound_port": "8000",
+          "outbound_ip": "103.142.96.63",
+          "outbound_port": "9307",
+          "protocol": 
